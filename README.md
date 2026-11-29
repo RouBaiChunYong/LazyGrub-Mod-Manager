@@ -5,7 +5,7 @@
 
 ## 演示
 
-(https://github.com/user-attachments/assets/5567f51b-0509-4c4d-92f2-3b4ae800dfe2)
+https://github.com/user-attachments/assets/5567f51b-0509-4c4d-92f2-3b4ae800dfe2
 
 
 前往 [Releases 发布页面](../../releases)，根据电脑环境选择其中一个 ZIP：
